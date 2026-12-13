@@ -1,7 +1,7 @@
 {
   "qq_number": "3365545102",
   "group_number": "1095946564",
-  "updated_at": "2026-12-11T14:05:07+00:00",
+  "updated_at": "2026-12-13T07:44:39+00:00",
   "skins": [
     {
       "name": "Tu-345",
@@ -303,6 +303,13 @@
       "thumb": "Tu-353.bds_py_26_light_thumb.png",
       "full": "Tu-353.bds_py_26_light_thumb.png",
       "file_id": "c4e5e5c7eba8e24cdab15ba251885cfc"
+    },
+    {
+      "name": "Tu-336",
+      "file": "Tu-336.bdi",
+      "thumb": "Tu-336.bdi_py_26_light_thumb.png",
+      "full": "Tu-336.bdi_py_26_light_thumb.png",
+      "file_id": "a73e3db3cb91f50ad1b829a7870ba374"
     }
   ]
 }
