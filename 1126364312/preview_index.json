@@ -1,7 +1,7 @@
 {
   "qq_number": "3365545102",
   "group_number": "1126364312",
-  "updated_at": "2026-12-20T14:59:08+00:00",
+  "updated_at": "2026-12-21T07:29:35+00:00",
   "skins": [
     {
       "name": "Tu-qq人年2",
@@ -723,6 +723,13 @@
       "thumb": "Tu-qq人年47.bdi_py_26_light_thumb.png",
       "full": "Tu-qq人年47.bdi_py_26_light_thumb.png",
       "file_id": "a4e4979741c45950f28364f1077ce879"
+    },
+    {
+      "name": "Tu-qq人年47",
+      "file": "Tu-qq人年47.bds",
+      "thumb": "Tu-qq人年47.bds_py_26_light_thumb.png",
+      "full": "Tu-qq人年47.bds_py_26_light_thumb.png",
+      "file_id": "3b0b05a55406624909a548428f3a7ef5"
     }
   ]
 }
